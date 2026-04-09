@@ -91,6 +91,32 @@ The app will be running at [http://localhost:5173](http://localhost:5173).
 
 ---
 
+## 🌐 Deployment
+
+This project is configured for easy deployment using **Render** (Backend) and **Vercel** (Frontend).
+
+### 1. Deploy the Backend (Node.js) to Render
+
+- Create a new **Web Service** on [Render](https://render.com/).
+- Connect this repository.
+- **Root Directory**: `server`
+- **Build Command**: `npm install`
+- **Start Command**: `npm start`
+- **Environment Variables**:
+  - `PORT`: `5000`
+  - `OPENROUTER_API_KEY`: `your_api_key_here`
+
+### 2. Deploy the Frontend (React/Vite) to Vercel
+
+- Create a new project on [Vercel](https://vercel.com/).
+- Connect this repository.
+- **Root Directory**: `client`
+- **Framework Preset**: `Vite`
+- **Environment Variables**:
+  - `VITE_API_BASE_URL`: `https://your-backend-url.onrender.com` (use your Render deployment URL)
+
+---
+
 ## 📖 License
 
 This project is open-source and available under the [MIT License](LICENSE).

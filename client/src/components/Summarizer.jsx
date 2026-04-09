@@ -21,7 +21,8 @@ export default function Summarizer() {
     setResult(null);
     
     try {
-      const response = await axios.post('http://localhost:5000/api/summarize', {
+      const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+      const response = await axios.post(`${apiBaseUrl}/api/summarize`, {
         text,
         length
       });
