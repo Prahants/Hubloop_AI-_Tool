@@ -39,8 +39,7 @@ app.post('/api/summarize', async (req, res) => {
 
   try {
     const response = await openRouterClient.chat.completions.create({
-      model: 'google/gemma-4-26b-a4b-it:free',
-      response_format: { type: 'json_object' },
+      model: 'openai/gpt-4o-mini',
       messages: [
         {
           role: 'system',

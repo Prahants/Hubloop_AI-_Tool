@@ -15,7 +15,7 @@ function App() {
               </h1>
             </div>
             <p className="text-sm text-zinc-400 max-w-xl leading-relaxed">
-              Distill long texts into concise summaries, isolate key points, and detect tone instantly. Powered by OpenRouter & Gemma.
+              Distill long texts into concise summaries, isolate key points, and detect tone instantly. Powered by OpenRouter & GPT-4o-mini.
             </p>
           </div>
         </div>

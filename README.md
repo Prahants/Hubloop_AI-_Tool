@@ -42,7 +42,7 @@ It demonstrates how AI can be used to **process, structure, and enhance textual 
 
 **AI Layer:**
 - OpenRouter (OpenAI-compatible API)
-- Models used: `google/gemma-4-26b-a4b-it:free` (configurable)
+- Models used: `openai/gpt-4o-mini` (configurable)
 
 ---
 
